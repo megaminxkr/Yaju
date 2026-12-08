@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1f2426">
+<title>野獣先輩の魅力｜ミーム観察室</title>
+<meta name="description" content="810の語呂合わせや「やりますねぇ」の響きから、野獣先輩がネットミームとして親しまれる面白さを探る小さな展示。">
+<style>
+:root{color-scheme:light;--paper:#f7f6ee;--ink:#202528;--green:#c3fa59;--dark:#1f2526;--line:#c0c2b7;font-family:system-ui,-apple-system,"Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;color:var(--ink);background:var(--paper);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0}
+a{color:inherit;text-underline-offset:.28em}
+a:focus-visible,button:focus-visible{outline:3px solid #287752;outline-offset:5px}
+.wrap{width:min(1150px,calc(100% - 3rem));margin-inline:auto}
+header{border-bottom:1px solid var(--line)}
+.bar,nav,.brand{display:flex;align-items:center}
+.bar{min-height:74px;justify-content:space-between;gap:1rem}
+.brand{gap:.65rem;font-weight:850;letter-spacing:.05em;text-decoration:none}
+.mark{position:relative;width:26px;height:25px;border:3px solid;border-radius:6px}
+.mark:before,.mark:after{content:"";position:absolute;background:currentColor}
+.mark:before{inset:4px;border-radius:50%}.mark:after{height:3px;width:15px;top:22px;left:3px}
+nav{gap:clamp(.8rem,3vw,2.5rem);font-size:.92rem;font-weight:650}
+nav a{text-decoration:none}nav a:hover{text-decoration:underline}
+.skip{position:absolute;left:.5rem;top:-8rem;background:white;padding:.8rem;z-index:5}
+.skip:focus{top:.5rem}
+.hero{display:grid;grid-template-columns:.96fr 1.04fr;align-items:center;gap:clamp(2rem,5vw,5rem);padding-block:clamp(3rem,6vw,5.5rem)}
+.kicker,figcaption,.micro,.tag{font-family:ui-monospace,"SFMono-Regular",Consolas,monospace;letter-spacing:.09em;font-size:.82rem;font-weight:700}
+.kicker{display:flex;align-items:center;gap:.7rem;margin:0 0 1.4rem}.kicker:before{content:"";height:3px;width:2.25rem;background:var(--ink)}
+h1,h2,h3,p,figure{margin:0}h1,h2,h3{line-break:strict;text-wrap:balance}
+h1{font-size:clamp(2.8rem,5.6vw,5.4rem);letter-spacing:-.065em;line-height:1.15;font-weight:900}
+h1 span{display:block}h1 b{font-weight:inherit;background:linear-gradient(transparent 72%,var(--green) 72%,var(--green) 94%,transparent 94%)}
+.lead{line-height:1.95;max-width:32em;margin:1.55rem 0}
+.cta{display:inline-block;background:var(--ink);color:white;border-radius:4px;font-weight:700;padding:.78rem 1.35rem;text-decoration:none}.cta:hover{background:#3a4446}
+.poster{background:var(--dark);color:var(--green);padding:clamp(1.1rem,2.4vw,2rem);border-radius:6px;overflow:hidden}
+.poster-top,.poster-bottom{display:flex;justify-content:space-between;align-items:center;gap:.75rem}
+.poster-top{border-bottom:1px solid #6c7964;padding-bottom:.66rem}
+.poster-bottom{margin-top:.8rem;font-size:.8rem;color:#d5dacd}
+.screen{position:relative;isolation:isolate;overflow:hidden;display:grid;place-content:center;aspect-ratio:1.9;margin-top:1.2rem;border:1px solid #61704e;border-radius:18% / 14%;background:radial-gradient(ellipse,#405736 0,#29362c 58%,#121d19 97%)}
+.screen:after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,transparent 0 2px,#131b173f 2px 4px)}
+.digits{font:900 clamp(5rem,12vw,10rem)/1 ui-monospace,monospace;letter-spacing:-.11em;padding-right:.11em;transform:skewX(-8deg);text-shadow:0 0 .13em #baf56870}
+.ticks{display:inline-block;width:48px;height:10px;background:repeating-linear-gradient(90deg,var(--green) 0 2px,transparent 2px 5px)}
+section{scroll-margin-top:1.5rem}
+.guide{border-top:2px solid var(--ink);padding-block:2.7rem 3.5rem}
+.heading{margin-bottom:1.8rem}.heading .kicker{margin-bottom:.65rem}
+h2{font-size:clamp(1.75rem,3.3vw,2.65rem);letter-spacing:-.045em;line-height:1.35}
+.items{display:grid;grid-template-columns:1fr 1fr 1fr;gap:clamp(1.5rem,3vw,3rem)}
+.item{border-top:1px solid var(--line);padding-top:1.25rem}
+.tag{display:inline-block;color:#425b37}
+h3{font-size:1.34rem;line-height:1.6;letter-spacing:-.03em;margin:.45rem 0 .5rem}
+.item p,.experiment p{line-height:1.95}
+.experiment{background:var(--dark);color:var(--paper);padding-block:clamp(2.25rem,5vw,4rem)}
+.lab-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(2rem,7vw,6rem);align-items:center}
+.experiment .kicker{color:var(--green)}.experiment .kicker:before{background:var(--green)}
+.intro{margin-top:1rem;color:#d8dcd5}
+.panel{color:var(--ink);background:var(--paper);border-radius:5px;padding:clamp(1.1rem,3vw,2rem)}
+.switch{display:flex;flex-wrap:wrap;gap:.45rem;margin-bottom:1.2rem}
+.switch[hidden]{display:none}
+button{border:1px solid #899184;border-radius:3px;background:transparent;color:inherit;font:inherit;font-weight:650;padding:.5rem .9rem;cursor:pointer;min-height:44px}
+button[aria-pressed=true]{background:var(--green);border-color:var(--ink);box-shadow:inset 0 -2px var(--ink)}
+.example{font-size:.95rem}.quote{font-weight:850;font-size:clamp(1.65rem,3vw,2.3rem);letter-spacing:-.055em}
+.reading{border-top:1px solid var(--line);padding-top:.85rem;margin-top:.55rem}
+footer{padding-block:1.8rem;font-size:.9rem;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+@media(max-width:760px){.hero,.lab-grid{grid-template-columns:1fr}.hero{gap:2rem}.poster{width:100%}.digits{font-size:clamp(5rem,21vw,9.5rem)}.items{grid-template-columns:1fr}.item{padding-top:1rem}.kicker{margin-bottom:1rem}}
+@media(max-width:480px){.wrap{width:calc(100% - 2rem)}.bar{min-height:62px}.brand{gap:.4rem;font-size:.94rem}nav{gap:.75rem;font-size:.86rem}.hero{padding-block:2.5rem}.lab-grid{gap:1.4rem}}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">本文へ</a>
+<header><div class="bar wrap"><a href="#top" class="brand"><span aria-hidden="true" class="mark"></span>ミーム観察室</a><nav aria-label="ページ内メニュー"><a href="#guide">魅力を読む</a><a href="#lab">ことば実験室</a></nav></div></header>
+<main id="main">
+<div class="hero wrap">
+<div><p class="kicker" lang="en">MEME FIELD NOTES</p>
+<h1><span>野獣先輩の</span><span><b>ここが面白い。</b></span></h1>
+<p class="lead">時計を見たら、8時10分。それだけで「野獣先輩」が頭に浮かぶ人がいる。どうして数字や短いひと言が、知っている人同士の合図になるんだろう。</p>
+<a class="cta" href="#guide">ミームの魅力を読む</a></div>
+<figure class="poster" aria-label="数字の810を映したレトロなモニター風の図"><div class="poster-top micro"><span lang="en">YA-JŪ / SIGNAL</span><span class="ticks" aria-hidden="true"></span></div><div class="screen"><span class="digits">810</span></div><figcaption class="poster-bottom"><span>8（や）＋ 10（じゅう）</span><span lang="en">YA-JŪ</span></figcaption></figure>
+</div>
+<section id="guide" class="guide wrap" aria-labelledby="guide-title"><div class="heading"><p class="kicker" lang="en">FIELD GUIDE</p><h2 id="guide-title">思わず誰かに伝えたくなる理由</h2></div>
+<div class="items">
+<article class="item"><span class="tag">語呂合わせ</span><h3>数字が名前に聞こえる。</h3><p>「野獣先輩」は、日本のネットで映像の出演者についた呼び名。「野獣」を「や・じゅう」と区切れば、8と10になる。この読み方を一度覚えると、カレンダーの8月10日まで名前を隠した判じ絵に見えてくる。</p></article>
+<article class="item"><span class="tag">語録</span><h3>「ぇ」に声が宿る。</h3><p>野獣先輩の言い回しとして知られる「やりますねぇ」。声に出して「やりますね」と読み比べてみよう。最後を少し伸ばすだけで、感心してひと呼吸おく感じが出る。文字だけで言い方までまねできる。</p></article>
+<article class="item"><span class="tag">見立て</span><h3>笑いの続きを作れる。</h3><p>たとえば架空の喫茶店で、お会計が810円。レシートに「先輩価格」と一筆添えたら、それだけで小ネタになる。同じ語呂から、次の人は何を思いつくのか。そこにも楽しみがある。</p></article>
+</div></section>
+<section class="experiment" id="lab" aria-labelledby="lab-title"><div class="wrap lab-grid"><div><p class="kicker" lang="en">PHRASE LAB</p><h2 id="lab-title">ことば実験室</h2><p class="intro">同じ「やりますねぇ」も、誰に、どんな場面で言うかで響きが変わる。三つの架空の場面で聞き比べるつもりで読んでみよう。</p></div>
+<div class="panel"><div class="switch" role="group" aria-label="場面を選ぶ" hidden><button type="button" data-scene="jazz" aria-pressed="true">合奏</button><button type="button" data-scene="puzzle" aria-pressed="false">パズル</button><button type="button" data-scene="receipt" aria-pressed="false">買い物</button></div>
+<div aria-live="polite" aria-atomic="true"><p class="example" id="scene">合奏の最後。友達が即興のソロをぴたりと決めた。</p><p class="quote">「やりますねぇ」</p><p class="reading" id="meaning">最後の音の余韻を聴いてからひと言。拍手に添える、ちょっとくだけた称賛になる。</p></div>
+<noscript><p class="reading">パズルを一手で解いた友達に言えば驚きに、810円ぴったりのレシートを見せた友達に言えば語呂合わせに気づいた合図になる。</p></noscript>
+</div></div></section>
+</main>
+<footer class="wrap"><strong>ミーム観察室</strong><a href="#top">先頭に戻る</a></footer>
+<script>
+const scenes = {
+  jazz: ['合奏の最後。友達が即興のソロをぴたりと決めた。', '最後の音の余韻を聴いてからひと言。拍手に添える、ちょっとくだけた称賛になる。'],
+  puzzle: ['ずっと悩んでいたパズルを、隣の人がたった一手で解いた。', '盤面と相手の顔を二度見してひと言。「その手があったか」という驚きがにじむ。'],
+  receipt: ['友達が、合計810円のレシートを無言でこちらに向けた。', '金額を見て、目が合ったところでひと言。「その語呂、こっちも気づいたよ」という返事になる。']
+};
+const controls = document.querySelector('.switch');
+const buttons = controls.querySelectorAll('button');
+for (const button of buttons) {
+  button.addEventListener('click', () => {
+    const [scene, meaning] = scenes[button.dataset.scene];
+    document.getElementById('scene').textContent = scene;
+    document.getElementById('meaning').textContent = meaning;
+    for (const option of buttons) option.setAttribute('aria-pressed', String(option === button));
+  });
+}
+controls.hidden = false;
+</script>
+</body>
+</html>
